@@ -1,0 +1,4 @@
+prompt,val_acc,test_acc,parse_failures,unsure,mistake_1 (test),mistake_2 (test)
+v1,0.7,0.688,1,0,How long does it take for a transfer to get to a recipient? | true=transfer_not_received_by_recipient | pred=transfer_timing,how long do money transfers take? | true=transfer_not_received_by_recipient | pred=transfer_timing
+v2,0.68,0.72,0,0,I made a money transaction but the recipient can't see it | true=transfer_not_received_by_recipient | pred=pending_transfer,How long does it take for a transfer to get to a recipient? | true=transfer_not_received_by_recipient | pred=transfer_timing
+v3,0.72,0.68,1,2,How long does it take for a transfer to get to a recipient? | true=transfer_not_received_by_recipient | pred=transfer_timing,how long do money transfers take? | true=transfer_not_received_by_recipient | pred=transfer_timing

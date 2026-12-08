@@ -1,0 +1,527 @@
+version,text,raw_output,seconds
+warmup,hello,OK.,4.044893799999954
+v1,How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.,transfer_timing,1.9009752000001754
+v1,Explain to me why a transfer would be declined.,declined_transfer,0.42075930000009976
+v1,"As I double checked that I have the correct account details that i submitted , they're right for sure. Transfer is still pending so far.",pending_transfer,0.6912843000000066
+v1,I am waiting for the money to enter my account. How long does it take?,transfer_timing,0.5698714999998629
+v1,Why was I unable to finish this transfer?,transfer_timing,0.33989569999994274
+v2,How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.,transfer_timing,2.81031879999955
+v2,Explain to me why a transfer would be declined.,declined_transfer,0.39783100000022387
+v2,"As I double checked that I have the correct account details that i submitted , they're right for sure. Transfer is still pending so far.",pending_transfer,0.7100750999998127
+v2,I am waiting for the money to enter my account. How long does it take?,transfer_timing,0.6252352999999857
+v2,Why was I unable to finish this transfer?,declined_transfer,0.40326120000008814
+v3,How much time do transfers typically take? I sent money to a friend who needs it urgently. It's been hours and has not gone through.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",9.801564700000199
+v3,Explain to me why a transfer would be declined.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",0.9113412000006065
+v3,"As I double checked that I have the correct account details that i submitted , they're right for sure. Transfer is still pending so far.","{""label"": ""pending_transfer"", ""confidence"": 0.9}",1.3000275000003967
+v3,I am waiting for the money to enter my account. How long does it take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.0501258000003872
+v3,Why was I unable to finish this transfer?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",0.8863401000007798
+v1,I made a transfer and they haven't received the money I sent them.,transfer_not_received_by_recipient,0.6330324999998993
+v1,Why hasn't the transaction I did to my friend arrive yet?,transfer_not_received_by_recipient,0.5375286999997115
+v1,"How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.",transfer_timing,0.8598328000007314
+v1,Still waiting for transfer to be completed.,pending_transfer,0.3193708000007973
+v1,I'm waiting for my transaction to complete.,pending_transfer,0.36890149999999267
+v1,Why hasn't my friend received the transaction?,transfer_not_received_by_recipient,0.4716828999999052
+v1,The recipient doesn't see the money transaction I made,transfer_not_received_by_recipient,0.488561899999695
+v1,Is there a reason a payment is showing complete on my side but the person who is receiving it has not gotten it?,transfer_not_received_by_recipient,0.7864981000002444
+v1,Recipient has not received the money,transfer_not_received_by_recipient,0.4316012999997838
+v1,I am trying to make a transfer to a different account but they keep getting declined. I have double checked all the details and the information is correct.,declined_transfer,0.7772929000002478
+v1,Why are my transfers getting declined?,declined_transfer,0.35445849999996426
+v1,I have a transfer that was declined.,declined_transfer,0.36137540000072477
+v1,What would be a reason my transfer got declined?,declined_transfer,0.3907122000000527
+v1,I received a decline message on a transfer,declined_transfer,0.3624533000001975
+v1,The transfer that I was trying to complete was declined. What was the cause?,declined_transfer,0.5598098999998911
+v1,Why does my card continually get declined? I thought I had enough money in there but I've tried several times now and it still isn't working.,transfer_not_received_by_recipient,0.8651775999996971
+v1,Why are my transfers getting declined?  I havent had a problem in the past.,declined_transfer,0.5486485000001267
+v1,"Why are all my transfers failing?  I have the details right and they won't complete.  I've been trying all day and they still won't go through, this is URGENT, please help.",transfer_timing,0.9810514000000694
+v1,My transfer is still pending,pending_transfer,0.271533800000725
+v1,Why is my transfer still pending after all this time?,pending_transfer,0.4222915999998804
+v1,I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?,transfer_timing,0.6921654999996463
+v1,Can you explain why my payment is still pending?,pending_transfer,0.415173300000788
+v1,I am having to wait for my transfer to be fully processed. It seems to be taking a very long time in the pending phase. What is the normal turn around time that I can expect to see it completed?,transfer_timing,1.0001878000002762
+v1,How long do I wait for a transfer to take?,transfer_timing,0.4124914000003628
+v1,I have a pending money transfer,pending_transfer,0.31653969999933906
+v1,For what reason is my transfer still pending now?,pending_transfer,0.41822549999960756
+v1,I have a transfer that was approved that I'm urgently waiting for. How long am I supposed to wait for it?,transfer_timing,0.6521886999998969
+v1,How long does a transfer take to reach one's account.,transfer_timing,0.41395100000045204
+v1,How long will a transfer from the US take?,transfer_timing,0.3395159000001513
+v1,"I need to make a transfer from Europe, how many days does this take?",transfer_timing,0.5146139000007679
+v1,What is the longest a US transfer should take to appear in my account?,transfer_timing,0.4973102000003564
+v1,"I need to transfer something ASAP from China, how long will it take to post to my account?",transfer_timing,0.6088868999995611
+v1,When will I receive a transfer from europe?,transfer_timing,0.40061450000030163
+v1,When will my transfer arrive from Europe?,transfer_timing,0.31440070000007836
+v1,When will the money be made available in my account?,transfer_timing,0.38148610000007466
+v1,How long does transfer from the US take?,transfer_timing,0.43548530000043684
+v1,"Your system is broken. My transfers keep failing, 5 times now.",failed_transfer,0.49745160000020405
+v1,My transfer failed when I tried.,failed_transfer,0.3430372000002535
+v1,Can you explain why my transfer was unsuccessful?,failed_transfer,0.38396709999960876
+v1,I think my transfer failed. What do I do now?,failed_transfer,0.43860490000042773
+v1,I've been trying to make a transfer and it doesn't seem to be working. (5 times) What is wrong with your system?,transfer_not_received_by_recipient,0.8930782999996154
+v1,Why was I not able to complete my transfer?,transfer_timing,0.464153100000658
+v1,"Hi, I'm buying my son Bertie a starter home in London.  I'm just trying to send the 5% deposit over to the agent. It's only £200,000 but seems to be throwing an error.  What is going on?  If I wait any longer the house prices might rise, can you look in to it please?",transfer_timing,1.7662626999999702
+v1,I think youre system may be broken because I have tried transfer money 5x and it isnt working!  I'm not doing anything complicated it is what I usually do.,transfer_not_received_by_recipient,1.0886282000001302
+v1,"I tried and tried, but I could not complete my transfer. Tell me what is wrong.",failed_transfer,0.6660866000001988
+v1,My money transfer has not arrived.,transfer_not_received_by_recipient,0.5279466000001776
+v1,I made a money transaction but the recipient can't see it,transfer_not_received_by_recipient,0.6717551000001549
+v1,How long does it take for a transfer to get to a recipient?,transfer_timing,0.5634538000003886
+v1,I transferred money but the recipient says it has not arrived. Why would this be?,transfer_not_received_by_recipient,0.7551064999997834
+v1,The transfer I did hasn't arrived,transfer_not_received_by_recipient,0.5046203000001697
+v1,how long do money transfers take?,transfer_timing,0.40036739999959536
+v1,I transferred some money and it didint arrive,transfer_not_received_by_recipient,0.5805857999994259
+v1,Where is the transfer I started?,transfer_timing,0.3703562000000602
+v1,transaction failed?,failed_transfer,0.2782334000003175
+v1,I completed a money transaction but the recipient hasn't received it,transfer_not_received_by_recipient,0.620267899999817
+v1,The receipient doesn't see my money transfer.,transfer_not_received_by_recipient,0.5758727000002182
+v1,"I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?",transfer_not_received_by_recipient,1.8263594000000012
+v1,I need to find out why my transfer didn't get there.,transfer_not_received_by_recipient,0.6245443000007072
+v1,"I've just moved address from a place in Durham to a place in Walton-On-The-Naze.  I have a new landlord at my new house and they haven't got my payment but I know I sent it on time, can you check they got it please?",transfer_not_received_by_recipient,1.7516828999996505
+v1,I sent money.  They haven't received it.,transfer_not_received_by_recipient,0.7101683000000776
+v1,"Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.",transfer_not_received_by_recipient,1.3038096999998743
+v1,Where is the transaction I made to a friend?,transfer_timing,0.49698019999959797
+v1,I made a transaction and it is taking a very long time to go through.,transfer_timing,0.6460575000000972
+v1,Is there a reason why my transaction is taking so long?,transfer_timing,0.576092599999356
+v1,How long will it take for my transaction to be completed?,transfer_timing,0.5778230000005351
+v1,I sent some money and the receiver can't access it.,transfer_not_received_by_recipient,0.7644025999998121
+v1,I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?,transfer_not_received_by_recipient,1.1171887000000424
+v1,"How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.",transfer_timing,1.1549142000003485
+v1,Why hasn't my recipient received their money?,transfer_not_received_by_recipient,0.6768507000006139
+v1,I am still awaiting the completion of the transaction.,pending_transfer,0.5465822999994998
+v1,I tried to make a transfer and it was declined. Why?,declined_transfer,0.6004880000000412
+v1,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,transfer_not_received_by_recipient,1.189948999999615
+v1,What would make a decline message show up during a transfer?,declined_transfer,0.6275404999996681
+v1,Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.,declined_transfer,1.4194133000000875
+v1,"How can I fix my card, it got declined twice.",declined_transfer,0.6102694000001065
+v1,My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.,declined_transfer,0.9500343999998222
+v1,Why did my transfer decline,declined_transfer,0.4571352000002662
+v1,"If the transfer details have already but reviewed and confirmed that they are correct, what other reason would cause my transfer to be declined?",declined_transfer,0.9503371999999217
+v1,Why did I get a transfer declined?,declined_transfer,0.5446974999995291
+v1,Why did my my transfer get declined?,declined_transfer,0.48662179999973887
+v1,"You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.",declined_transfer,1.2690075999998953
+v1,Why was I unable to do a transfer?,transfer_timing,0.5480258999996295
+v1,Trouble transferring transaction contact for help,transfer_timing,0.43049620000056166
+v1,When I try and to buy something using my card it keeps getting declined.,transfer_not_received_by_recipient,0.7256175000002258
+v1,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",declined_transfer,0.6833223000003272
+v1,My transfer got declined.,declined_transfer,0.3547049999997398
+v1,My transfer was declined,declined_transfer,0.3124872999997024
+v1,"I tired to move my money, but my transfer was declined.",declined_transfer,0.539939599999343
+v1,I would like to know why my transfer was declined.,declined_transfer,0.4893920000004073
+v1,For what reason was my transfer declined?,declined_transfer,0.4221642000002248
+v1,Double check your funds may be declined,declined_transfer,0.39874150000014197
+v1,"Why would my transfer be declined? I've checked that I've put in all the right details, but it is still declined.",declined_transfer,0.8643935999998575
+v1,I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?,transfer_timing,0.7836357000005592
+v1,Are there any restrictions causing my transfer to be declined?,declined_transfer,0.512035100000503
+v1,"I think my transfer was declined, but why?",declined_transfer,0.4690656000002491
+v1,"I did transfer, why is it pending",pending_transfer,0.3681427999999869
+v1,How long for money transfer to show?,transfer_timing,0.39071119999971415
+v1,Why is my transfer not done yet?,pending_transfer,0.41005889999996725
+v1,I have a pending transfer,pending_transfer,0.3233520999992834
+v1,I am waiting for a pending money transfer to process.,pending_transfer,0.4505495000003066
+v1,i transfered however its still pending,pending_transfer,0.439669700000195
+v1,I have a transfer that's pending and wanted to know how long it is going to take to process?,pending_transfer,0.7215198999992936
+v1,I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed,pending_transfer,0.8136875000000146
+v1,How can I speed up a transfer?  Mine is pending.,pending_transfer,0.5754854000006162
+v1,How long can an EU transfer take?,transfer_timing,0.42275380000046425
+v1,How long does a transfer stay pending?,pending_transfer,0.3993367999992188
+v1,Why hasn't my transfer gone through yet?,pending_transfer,0.5260403000002043
+v1,When will the transfer go through?,transfer_timing,0.4778348999998343
+v1,"I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?",transfer_pending,1.0339764999998806
+v1,"I would like to know why my payment is still pending, can you help?",pending_transfer,0.6279716999997618
+v1,"Why does my transfer say ""pending""?",pending_transfer,0.48709820000021864
+v1,How long can I expect a transfer to pend for?,pending_transfer,0.5194766000004165
+v1,For how long will my transfer be pending?,pending_transfer,0.41957520000050863
+v1,Transferring money in 2018 to another country shouldn't take this long. My transfer has been pending for too long. I verified my account details are correct.,transfer_timing,0.9981621999995696
+v1,Why is a money transfer not showing?,transfer_not_received_by_recipient,0.5478972000000795
+v1,The transfer is coming up as pending the payment is due today. Will I be charged a fee?,pending_transfer,0.6838680999999269
+v1,I am still waiting for a money transfer to show,pending_transfer,0.4389881000006426
+v1,My transfer hasn't gone through yet.,pending_transfer,0.40999569999985397
+v1,I am confused as to why my transfer could still be pending.,pending_transfer,0.5138490999997885
+v1,How long does it take for a money transfer to show?,transfer_timing,0.505037099999754
+v1,What is the wait time for a transfer from the US?,transfer_timing,0.5403130000004239
+v1,I need a fast transfer from China?  How fast will it be?,transfer_timing,0.6238582000005408
+v1,how soon will I see the transfer in my account?,transfer_timing,0.5520120000001043
+v1,How many days does it take until funds are in my account?,transfer_timing,0.6083176999991338
+v1,What is the fastest that I can make a transfer?,transfer_timing,0.5547096999998757
+v1,how long dies it take for transfers to reflect on my balance,transfer_timing,0.61126349999995
+v1,"If I started the Bank transfer from Europe, how long will the process take to complete?",transfer_timing,0.7431801000002451
+v1,When will a transfer reach my account?,transfer_timing,0.45056040000054054
+v1,When should I expect to see my transfer hit my account?,transfer_timing,0.5318342000000484
+v1,Will my transfer immediately show up in my account?,transfer_timing,0.5342089000005217
+v1,"If I need to do a quick transfer from China, how long should I expect the transfer to take?",transfer_timing,0.7713059999996403
+v1,When does the money get transferred to my account,transfer_timing,0.5024413000001005
+v1,How long do i have to wait for a transfer to reach my account?,transfer_timing,0.6320764000001873
+v1,How long does it take for funds to come through the US to my account?,transfer_timing,0.5977103000004718
+v1,How long is my Europe transfer wait?,transfer_timing,0.4328150999999707
+v1,How long do I have to wait for a transfer from the US?,transfer_timing,0.5808760999998412
+v1,How long is the wait for a US transfer?,transfer_timing,0.47650270000031014
+v1,How many days until the money will be in my account?,transfer_timing,0.5307881999997335
+v1,How long does it take for a transfer?,transfer_timing,0.39856089999921096
+v1,when will i receive a US transfer,transfer_timing,0.3752669000004971
+v1,How long does it take to process transfers from Europe?,transfer_timing,0.4933592999996108
+v1,I have to transfer something to China as fast as I can. How long will it take to arrive in China?,transfer_timing,0.7705575999998473
+v1,"How long does a transfer take from the point it's sent, to the point it arrives in my account?",transfer_timing,0.7201666000000841
+v1,If my transfer is from Europe how long will it take?,transfer_timing,0.5192661999999473
+v1,When will money be available in my account?,transfer_timing,0.4101020999996763
+v1,dont understand why transfer failed,declined_transfer,0.35647640000024694
+v1,My transfer didn't work,failed_transfer,0.33740990000023885
+v1,Tell me why my transfer failed!,failed_transfer,0.3678906000004645
+v1,My transfer did not go through.,transfer_not_received_by_recipient,0.5695318999996744
+v1,Can you help me figure out what's happening? I'm trying to transfer money to a friend but it keeps getting returned. I'm not sure what i'm doing wrong.,transfer_not_received_by_recipient,1.1808767000002263
+v1,My transfer didn't go through.,transfer_not_received_by_recipient,0.5018774000000121
+v1,I could not get my transfer to happen correctly and was wondering why?,transfer_timing,0.5722901999997703
+v1,"I transferred my funds, why did it not go through?",transfer_not_received_by_recipient,0.6056083000003127
+v1,Why hasn't my transfer been made?,transfer_timing,0.4204561000005924
+v1,My transfer will not go through.,failed_transfer,0.4025691000006191
+v1,"The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?",transfer_timing,0.9427181999999448
+v1,Is the system down? I've been trying to do a transfer and have failed?,failed_transfer,0.6891438000002381
+v1,I tried to make a transfer but it failed,failed_transfer,0.5642597999994905
+v1,Why couldn't I complete a transfer?,transfer_timing,0.4630078999998659
+v1,"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",transfer_not_received_by_recipient,1.6413495999995575
+v1,"I can not seem to make a successful transfer, can you tell me what I'm doing wrong?",transfer_not_received_by_recipient,0.9933668000003308
+v1,"Please help me as i am continuously facing the issue in transferring money to my friends, as all my transactions are getting failed.",failed_transfer,0.957387700000254
+v1,"I am trying to make a transfer and am unsuccessful, can you please tell me why?",failed_transfer,1.307731099999728
+v1,My transfer did not seem to work.,transfer_not_received_by_recipient,6.446938799999771
+v1,"I've now been trying to do a really standard transfer 5 times already. What's going on, is your system broken or something?!",transfer_not_received_by_recipient,1.0161222999995516
+v1,help me with my transfer,transfer_timing,0.32845739999993384
+v1,Says my transfer can't be completed?,declined_transfer,0.43388379999942117
+v1,can you tell me why my transfer failed?,failed_transfer,0.45184149999931833
+v1,Why didn't my transfer go through?,transfer_timing,0.3776486999995541
+v1,I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?,transfer_timing,0.9287091999995027
+v2,I made a transfer and they haven't received the money I sent them.,transfer_not_received_by_recipient,3.1395605999996405
+v2,Why hasn't the transaction I did to my friend arrive yet?,transfer_timing,0.5056108000007953
+v2,"How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.",transfer_timing,1.0975619999999253
+v2,Still waiting for transfer to be completed.,pending_transfer,0.4209143000007316
+v2,I'm waiting for my transaction to complete.,pending_transfer,0.4425755999991452
+v2,Why hasn't my friend received the transaction?,transfer_not_received_by_recipient,0.5938608000005843
+v2,The recipient doesn't see the money transaction I made,pending_transfer,0.5715862000006382
+v2,Is there a reason a payment is showing complete on my side but the person who is receiving it has not gotten it?,transfer_not_received_by_recipient,0.9236255000005258
+v2,Recipient has not received the money,transfer_not_received_by_recipient,0.5662782999997944
+v2,I am trying to make a transfer to a different account but they keep getting declined. I have double checked all the details and the information is correct.,declined_transfer,1.167298899999878
+v2,Why are my transfers getting declined?,declined_transfer,0.744742299999416
+v2,I have a transfer that was declined.,declined_transfer,1.269655999999486
+v2,What would be a reason my transfer got declined?,declined_transfer,4.728993900000205
+v2,I received a decline message on a transfer,declined_transfer,0.5612984999997934
+v2,The transfer that I was trying to complete was declined. What was the cause?,declined_transfer,0.7426832999999533
+v2,Why does my card continually get declined? I thought I had enough money in there but I've tried several times now and it still isn't working.,declined_transfer,1.0776928000004773
+v2,Why are my transfers getting declined?  I havent had a problem in the past.,declined_transfer,0.6994450000001962
+v2,"Why are all my transfers failing?  I have the details right and they won't complete.  I've been trying all day and they still won't go through, this is URGENT, please help.",failed_transfer,1.218513200000416
+v2,My transfer is still pending,pending_transfer,0.37861400000019785
+v2,Why is my transfer still pending after all this time?,transfer_timing,0.5029635000000781
+v2,I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?,transfer_timing,0.8746166999999332
+v2,Can you explain why my payment is still pending?,pending_transfer,0.4525359000008393
+v2,I am having to wait for my transfer to be fully processed. It seems to be taking a very long time in the pending phase. What is the normal turn around time that I can expect to see it completed?,transfer_timing,1.3058992000005674
+v2,How long do I wait for a transfer to take?,transfer_timing,0.5603243999994447
+v2,I have a pending money transfer,pending_transfer,0.4423399999996036
+v2,For what reason is my transfer still pending now?,transfer_timing,0.5278114000002461
+v2,I have a transfer that was approved that I'm urgently waiting for. How long am I supposed to wait for it?,transfer_timing,0.904000200000155
+v2,How long does a transfer take to reach one's account.,transfer_timing,0.559847799999261
+v2,How long will a transfer from the US take?,transfer_timing,0.4567520999999033
+v2,"I need to make a transfer from Europe, how many days does this take?",transfer_timing,0.694598699999915
+v2,What is the longest a US transfer should take to appear in my account?,transfer_timing,0.6017099999999118
+v2,"I need to transfer something ASAP from China, how long will it take to post to my account?",transfer_timing,0.7122233000000051
+v2,When will I receive a transfer from europe?,transfer_timing,0.42709560000002966
+v2,When will my transfer arrive from Europe?,transfer_timing,0.42633630000000267
+v2,When will the money be made available in my account?,transfer_timing,0.4276305000003049
+v2,How long does transfer from the US take?,transfer_timing,0.4435566000001927
+v2,"Your system is broken. My transfers keep failing, 5 times now.",failed_transfer,0.6192829999999958
+v2,My transfer failed when I tried.,failed_transfer,0.37864779999927123
+v2,Can you explain why my transfer was unsuccessful?,failed_transfer,0.4223760000004404
+v2,I think my transfer failed. What do I do now?,failed_transfer,0.49800279999999475
+v2,I've been trying to make a transfer and it doesn't seem to be working. (5 times) What is wrong with your system?,failed_transfer,0.9453324999994948
+v2,Why was I not able to complete my transfer?,declined_transfer,0.5918093999998746
+v2,"Hi, I'm buying my son Bertie a starter home in London.  I'm just trying to send the 5% deposit over to the agent. It's only £200,000 but seems to be throwing an error.  What is going on?  If I wait any longer the house prices might rise, can you look in to it please?",transfer_timing,2.1688558000005287
+v2,I think youre system may be broken because I have tried transfer money 5x and it isnt working!  I'm not doing anything complicated it is what I usually do.,failed_transfer,1.2009168000004138
+v2,"I tried and tried, but I could not complete my transfer. Tell me what is wrong.",failed_transfer,0.7099377999993521
+v2,My money transfer has not arrived.,transfer_not_received_by_recipient,0.5176707999999053
+v2,I made a money transaction but the recipient can't see it,pending_transfer,0.5071541999996043
+v2,How long does it take for a transfer to get to a recipient?,transfer_timing,0.5694798999993509
+v2,I transferred money but the recipient says it has not arrived. Why would this be?,transfer_not_received_by_recipient,0.7737354999999297
+v2,The transfer I did hasn't arrived,transfer_not_received_by_recipient,0.5362008000001879
+v2,how long do money transfers take?,transfer_timing,0.416314400000374
+v2,I transferred some money and it didint arrive,failed_transfer,0.5019563999994716
+v2,Where is the transfer I started?,transfer_timing,0.42943800000011834
+v2,transaction failed?,failed_transfer,0.3184332999999242
+v2,I completed a money transaction but the recipient hasn't received it,transfer_not_received_by_recipient,0.7701527999997779
+v2,The receipient doesn't see my money transfer.,transfer_not_received_by_recipient,0.7138614999994388
+v2,"I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?",transfer_not_received_by_recipient,2.0326639000004434
+v2,I need to find out why my transfer didn't get there.,transfer_timing,0.5907402000002548
+v2,"I've just moved address from a place in Durham to a place in Walton-On-The-Naze.  I have a new landlord at my new house and they haven't got my payment but I know I sent it on time, can you check they got it please?",transfer_not_received_by_recipient,1.8459192999998777
+v2,I sent money.  They haven't received it.,transfer_not_received_by_recipient,0.7385502999995879
+v2,"Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.",transfer_not_received_by_recipient,1.284415699999954
+v2,Where is the transaction I made to a friend?,transfer_timing,0.5078716000007262
+v2,I made a transaction and it is taking a very long time to go through.,pending_transfer,0.66174140000021
+v2,Is there a reason why my transaction is taking so long?,transfer_timing,0.566859900000054
+v2,How long will it take for my transaction to be completed?,transfer_timing,0.6128587999992305
+v2,I sent some money and the receiver can't access it.,transfer_not_received_by_recipient,0.7628011999995579
+v2,I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?,transfer_timing,0.9929313000002367
+v2,"How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.",transfer_timing,1.177301300000181
+v2,Why hasn't my recipient received their money?,transfer_not_received_by_recipient,0.7422866999995676
+v2,I am still awaiting the completion of the transaction.,pending_transfer,0.5270577999999659
+v2,I tried to make a transfer and it was declined. Why?,declined_transfer,0.641239399999904
+v2,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,declined_transfer,1.0688717000002725
+v2,What would make a decline message show up during a transfer?,declined_transfer,0.6422302000000855
+v2,Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.,declined_transfer,1.4553761999995913
+v2,"How can I fix my card, it got declined twice.",declined_transfer,0.6159571999996842
+v2,My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.,declined_transfer,0.983532400000513
+v2,Why did my transfer decline,declined_transfer,0.4121188999997685
+v2,"If the transfer details have already but reviewed and confirmed that they are correct, what other reason would cause my transfer to be declined?",declined_transfer,0.9172580000004018
+v2,Why did I get a transfer declined?,declined_transfer,0.4721260999995138
+v2,Why did my my transfer get declined?,declined_transfer,0.4298527999999351
+v2,"You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.",declined_transfer,1.1739432000003944
+v2,Why was I unable to do a transfer?,declined_transfer,0.4779987000001711
+v2,Trouble transferring transaction contact for help,declined_transfer,0.45963019999999233
+v2,When I try and to buy something using my card it keeps getting declined.,declined_transfer,0.6066347999994832
+v2,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.",declined_transfer,0.7715227999997296
+v2,My transfer got declined.,declined_transfer,0.481702299999597
+v2,My transfer was declined,declined_transfer,0.4399794999999358
+v2,"I tired to move my money, but my transfer was declined.",declined_transfer,0.6447576000000481
+v2,I would like to know why my transfer was declined.,declined_transfer,0.6098280000005616
+v2,For what reason was my transfer declined?,declined_transfer,0.5030860999995639
+v2,Double check your funds may be declined,declined_transfer,0.47760460000063176
+v2,"Why would my transfer be declined? I've checked that I've put in all the right details, but it is still declined.",declined_transfer,0.9795572000002721
+v2,I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?,declined_transfer,1.0184338999997635
+v2,Are there any restrictions causing my transfer to be declined?,declined_transfer,0.6156590000000506
+v2,"I think my transfer was declined, but why?",declined_transfer,0.5414169000005131
+v2,"I did transfer, why is it pending",pending_transfer,0.4197345000002315
+v2,How long for money transfer to show?,transfer_timing,0.4492771000004723
+v2,Why is my transfer not done yet?,transfer_timing,0.44481919999998354
+v2,I have a pending transfer,pending_transfer,0.37700949999998556
+v2,I am waiting for a pending money transfer to process.,pending_transfer,0.5163198999998713
+v2,i transfered however its still pending,pending_transfer,0.4196062000000893
+v2,I have a transfer that's pending and wanted to know how long it is going to take to process?,transfer_timing,0.7829781000000366
+v2,I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed,transfer_timing,0.9031685999998444
+v2,How can I speed up a transfer?  Mine is pending.,pending_transfer,0.5906786000005013
+v2,How long can an EU transfer take?,transfer_timing,0.4670206999999209
+v2,How long does a transfer stay pending?,transfer_timing,0.45239479999963805
+v2,Why hasn't my transfer gone through yet?,pending_transfer,0.5217559000002439
+v2,When will the transfer go through?,transfer_timing,0.4713305000004766
+v2,"I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?",pending_transfer,1.0234785000002375
+v2,"I would like to know why my payment is still pending, can you help?",pending_transfer,0.6519319999997606
+v2,"Why does my transfer say ""pending""?",transfer_timing,0.5503954999994676
+v2,How long can I expect a transfer to pend for?,transfer_timing,7.013934900000095
+v2,For how long will my transfer be pending?,transfer_timing,0.5204178999993019
+v2,Transferring money in 2018 to another country shouldn't take this long. My transfer has been pending for too long. I verified my account details are correct.,pending_transfer,1.1545818000004147
+v2,Why is a money transfer not showing?,transfer_timing,0.45575230000031297
+v2,The transfer is coming up as pending the payment is due today. Will I be charged a fee?,transfer_timing,0.6233589000003121
+v2,I am still waiting for a money transfer to show,pending_transfer,0.38073050000002695
+v2,My transfer hasn't gone through yet.,pending_transfer,0.340023800000381
+v2,I am confused as to why my transfer could still be pending.,pending_transfer,0.4450318999997762
+v2,How long does it take for a money transfer to show?,transfer_timing,0.4357743999999002
+v2,What is the wait time for a transfer from the US?,transfer_timing,0.436112299999877
+v2,I need a fast transfer from China?  How fast will it be?,transfer_timing,0.5048095000001922
+v2,how soon will I see the transfer in my account?,transfer_timing,0.4158210000005056
+v2,How many days does it take until funds are in my account?,transfer_timing,0.46599889999924926
+v2,What is the fastest that I can make a transfer?,transfer_timing,0.4288299999998344
+v2,how long dies it take for transfers to reflect on my balance,transfer_timing,0.4358463999997184
+v2,"If I started the Bank transfer from Europe, how long will the process take to complete?",transfer_timing,0.6203924999999799
+v2,When will a transfer reach my account?,transfer_timing,0.4232884000002741
+v2,When should I expect to see my transfer hit my account?,transfer_timing,0.4733188999998674
+v2,Will my transfer immediately show up in my account?,transfer_timing,0.44941990000006626
+v2,"If I need to do a quick transfer from China, how long should I expect the transfer to take?",transfer_timing,0.7067642000001797
+v2,When does the money get transferred to my account,transfer_timing,0.4308055000001332
+v2,How long do i have to wait for a transfer to reach my account?,transfer_timing,0.5682440999999017
+v2,How long does it take for funds to come through the US to my account?,transfer_timing,0.6504656000006435
+v2,How long is my Europe transfer wait?,transfer_timing,0.36997319999954925
+v2,How long do I have to wait for a transfer from the US?,transfer_timing,0.5292289999997593
+v2,How long is the wait for a US transfer?,transfer_timing,7.520420599999852
+v2,How many days until the money will be in my account?,transfer_timing,0.48159490000034566
+v2,How long does it take for a transfer?,transfer_timing,0.43049209999935556
+v2,when will i receive a US transfer,transfer_timing,0.3954610999999204
+v2,How long does it take to process transfers from Europe?,transfer_timing,0.4984548000002178
+v2,I have to transfer something to China as fast as I can. How long will it take to arrive in China?,transfer_timing,0.7626585999996678
+v2,"How long does a transfer take from the point it's sent, to the point it arrives in my account?",transfer_timing,0.6397897999995621
+v2,If my transfer is from Europe how long will it take?,transfer_timing,0.45331239999995887
+v2,When will money be available in my account?,transfer_timing,0.43573600000036095
+v2,dont understand why transfer failed,failed_transfer,0.3362515999997413
+v2,My transfer didn't work,failed_transfer,0.30087709999952494
+v2,Tell me why my transfer failed!,failed_transfer,0.3610606000002008
+v2,My transfer did not go through.,failed_transfer,0.38589479999973264
+v2,Can you help me figure out what's happening? I'm trying to transfer money to a friend but it keeps getting returned. I'm not sure what i'm doing wrong.,failed_transfer,0.9244973000004393
+v2,My transfer didn't go through.,failed_transfer,0.34226739999940037
+v2,I could not get my transfer to happen correctly and was wondering why?,pending_transfer,0.4987050999998246
+v2,"I transferred my funds, why did it not go through?",failed_transfer,0.45813189999989845
+v2,Why hasn't my transfer been made?,pending_transfer,0.4545082000004186
+v2,My transfer will not go through.,failed_transfer,0.4180485000006229
+v2,"The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?",failed_transfer,0.9412514000005103
+v2,Is the system down? I've been trying to do a transfer and have failed?,failed_transfer,0.6243579000001773
+v2,I tried to make a transfer but it failed,failed_transfer,0.4264591000001019
+v2,Why couldn't I complete a transfer?,declined_transfer,0.43910000000050786
+v2,"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!",transfer_timing,1.3118647999999666
+v2,"I can not seem to make a successful transfer, can you tell me what I'm doing wrong?",failed_transfer,0.8840214000001652
+v2,"Please help me as i am continuously facing the issue in transferring money to my friends, as all my transactions are getting failed.",failed_transfer,7.161504900000182
+v2,"I am trying to make a transfer and am unsuccessful, can you please tell me why?",failed_transfer,0.7743467999998757
+v2,My transfer did not seem to work.,failed_transfer,0.4670095000001311
+v2,"I've now been trying to do a really standard transfer 5 times already. What's going on, is your system broken or something?!",failed_transfer,0.9321393000000171
+v2,help me with my transfer,pending_transfer,0.29302150000057736
+v2,Says my transfer can't be completed?,declined_transfer,0.38839110000026267
+v2,can you tell me why my transfer failed?,failed_transfer,0.4250021999996534
+v2,Why didn't my transfer go through?,declined_transfer,0.393053200000395
+v2,I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?,pending_transfer,0.886992900000223
+v3,I made a transfer and they haven't received the money I sent them.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",12.01309880000008
+v3,Why hasn't the transaction I did to my friend arrive yet?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.6469913999999335
+v3,"How long should a transfer normally take to process completely? I have a friend that needs it right away, but it's already been 2 hours and she hasn't received it.","{""label"": ""transfer_timing"", ""confidence"": 0.9}",2.011376200000086
+v3,Still waiting for transfer to be completed.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2264559000004738
+v3,I'm waiting for my transaction to complete.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2548257000007652
+v3,Why hasn't my friend received the transaction?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.4514423000000534
+v3,The recipient doesn't see the money transaction I made,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.5418478999999934
+v3,Is there a reason a payment is showing complete on my side but the person who is receiving it has not gotten it?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.7600726000000577
+v3,Recipient has not received the money,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.3531051999998454
+v3,I am trying to make a transfer to a different account but they keep getting declined. I have double checked all the details and the information is correct.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.8233956000003673
+v3,Why are my transfers getting declined?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.216243800000484
+v3,I have a transfer that was declined.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.2232192000001305
+v3,What would be a reason my transfer got declined?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.3497710000001462
+v3,I received a decline message on a transfer,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.28235979999954
+v3,The transfer that I was trying to complete was declined. What was the cause?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.456111100000271
+v3,Why does my card continually get declined? I thought I had enough money in there but I've tried several times now and it still isn't working.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.567388999999821
+v3,Why are my transfers getting declined?  I havent had a problem in the past.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.2375834000004033
+v3,"Why are all my transfers failing?  I have the details right and they won't complete.  I've been trying all day and they still won't go through, this is URGENT, please help.","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.8028592999999091
+v3,My transfer is still pending,"{""label"": ""pending_transfer"", ""confidence"": 0.9}",1.1155469000004814
+v3,Why is my transfer still pending after all this time?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.320397999999841
+v3,I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.7524135000003298
+v3,Can you explain why my payment is still pending?,"{""label"": ""transfer_timing"", ""confidence"": 0.8}",1.2702610000005734
+v3,I am having to wait for my transfer to be fully processed. It seems to be taking a very long time in the pending phase. What is the normal turn around time that I can expect to see it completed?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.8402948999992077
+v3,How long do I wait for a transfer to take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.0994011000002502
+v3,I have a pending money transfer,"{""label"": ""pending_transfer"", ""confidence"": 0.9}",0.921360100000129
+v3,For what reason is my transfer still pending now?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.016152900000634
+v3,I have a transfer that was approved that I'm urgently waiting for. How long am I supposed to wait for it?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.638183800000661
+v3,How long does a transfer take to reach one's account.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.343215699999746
+v3,How long will a transfer from the US take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.216192100000626
+v3,"I need to make a transfer from Europe, how many days does this take?","{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.4046865000000253
+v3,What is the longest a US transfer should take to appear in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.495480800000223
+v3,"I need to transfer something ASAP from China, how long will it take to post to my account?","{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.7259615000002668
+v3,When will I receive a transfer from europe?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.345373500000278
+v3,When will my transfer arrive from Europe?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1793399999996836
+v3,When will the money be made available in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2918931000003795
+v3,How long does transfer from the US take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2125657999995383
+v3,"Your system is broken. My transfers keep failing, 5 times now.","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.4143420000000333
+v3,My transfer failed when I tried.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.206224700000348
+v3,Can you explain why my transfer was unsuccessful?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.246073699999215
+v3,I think my transfer failed. What do I do now?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.357506899999862
+v3,I've been trying to make a transfer and it doesn't seem to be working. (5 times) What is wrong with your system?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.751720000000205
+v3,Why was I not able to complete my transfer?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.2400293999999121
+v3,"Hi, I'm buying my son Bertie a starter home in London.  I'm just trying to send the 5% deposit over to the agent. It's only £200,000 but seems to be throwing an error.  What is going on?  If I wait any longer the house prices might rise, can you look in to it please?","{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",3.2223706000004313
+v3,I think youre system may be broken because I have tried transfer money 5x and it isnt working!  I'm not doing anything complicated it is what I usually do.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.9217748999999458
+v3,"I tried and tried, but I could not complete my transfer. Tell me what is wrong.","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.4683902999995553
+v3,My money transfer has not arrived.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.4261883999997735
+v3,I made a money transaction but the recipient can't see it,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.1866330000002563
+v3,How long does it take for a transfer to get to a recipient?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.120927699999811
+v3,I transferred money but the recipient says it has not arrived. Why would this be?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.347996599999533
+v3,The transfer I did hasn't arrived,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.08896840000034
+v3,how long do money transfers take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1378167999992002
+v3,I transferred some money and it didint arrive,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.4837586000003284
+v3,Where is the transfer I started?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1841586000000461
+v3,transaction failed?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.0608425999998872
+v3,I completed a money transaction but the recipient hasn't received it,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.5531750999998621
+v3,The receipient doesn't see my money transfer.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.477705700000115
+v3,"I transferred the rent payment for my new place a couple days ago but the landlord says it's not there yet, despite showing up as done on my side. I checked the account number I sent it to and it's definitely correct. Can you please verify if the transaction really went through or not?","{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",2.9031301999993957
+v3,I need to find out why my transfer didn't get there.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.5588490000000093
+v3,"I've just moved address from a place in Durham to a place in Walton-On-The-Naze.  I have a new landlord at my new house and they haven't got my payment but I know I sent it on time, can you check they got it please?","{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",2.6689837000003536
+v3,I sent money.  They haven't received it.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.1780362999998033
+v3,"Hey, I need some help figuring out way my transfer is not complete yet. My Landlord hasn't got the money yet.She should have received it by now.","{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.793373900000006
+v3,Where is the transaction I made to a friend?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.1728462999999465
+v3,I made a transaction and it is taking a very long time to go through.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1616424000003462
+v3,Is there a reason why my transaction is taking so long?,"{""label"": ""transfer_timing"", ""confidence"": 0.8}",1.0735710999997536
+v3,How long will it take for my transaction to be completed?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.069004899999527
+v3,I sent some money and the receiver can't access it.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.2260397000000012
+v3,I sent my friend some money a few hours ago but she has not received it yet. She really needs it. How long does this take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.485042500000418
+v3,"How long do transfers need to come through? I sent some money to a friend, she needs it urgently, but seems it's still not there yet after a couple hours.","{""label"": ""transfer_timing"", ""confidence"": 0.9}",2.0013609999996333
+v3,Why hasn't my recipient received their money?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.476594799999475
+v3,I am still awaiting the completion of the transaction.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.270795299999918
+v3,I tried to make a transfer and it was declined. Why?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.4204956000003222
+v3,Good morning. I tried to make a purchase with my credit card last night and again this morning. Both times it was declined. Can you investigate?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.821958700000323
+v3,What would make a decline message show up during a transfer?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.3742123000001811
+v3,Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",2.2625034000002415
+v3,"How can I fix my card, it got declined twice.","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.3316111999993154
+v3,My transfers are being declined. IT has always worked for me but now it's declining my card. I've tried several times.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.7386953000004723
+v3,Why did my transfer decline,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.1937447000000247
+v3,"If the transfer details have already but reviewed and confirmed that they are correct, what other reason would cause my transfer to be declined?","{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.8107853000001342
+v3,Why did I get a transfer declined?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.3002944999998363
+v3,Why did my my transfer get declined?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.1865404999998646
+v3,"You keep declining my transfers? It's always been working really well so far, but when I tried to buy something just now the card got declined. I tried couple times already but same thing.","{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.795592100000249
+v3,Why was I unable to do a transfer?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",0.9878991000005044
+v3,Trouble transferring transaction contact for help,"{""label"": ""contact_support"", ""confidence"": 0.9}",0.9124413999998069
+v3,When I try and to buy something using my card it keeps getting declined.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.18182699999943
+v3,"When I submit a transfer, it is being declined.  The information I put in has been reviewed.","{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.5624189999998634
+v3,My transfer got declined.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.1629412000002048
+v3,My transfer was declined,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.142737600000146
+v3,"I tired to move my money, but my transfer was declined.","{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.409649599999284
+v3,I would like to know why my transfer was declined.,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.3319498999999269
+v3,For what reason was my transfer declined?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.2596618000006856
+v3,Double check your funds may be declined,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.280730599999515
+v3,"Why would my transfer be declined? I've checked that I've put in all the right details, but it is still declined.","{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.814786500000082
+v3,I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's broken?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.7506748000005246
+v3,Are there any restrictions causing my transfer to be declined?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.353334100000211
+v3,"I think my transfer was declined, but why?","{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.303917499999443
+v3,"I did transfer, why is it pending","{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.3826507999992828
+v3,How long for money transfer to show?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2203693999999814
+v3,Why is my transfer not done yet?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1858111000001372
+v3,I have a pending transfer,"{""label"": ""pending_transfer"", ""confidence"": 0.9}",1.0751538000004075
+v3,I am waiting for a pending money transfer to process.,"{""label"": ""pending_transfer"", ""confidence"": 0.9}",0.9959949999993114
+v3,i transfered however its still pending,"{""label"": ""pending_transfer"", ""confidence"": 0.9}",0.9490453000007619
+v3,I have a transfer that's pending and wanted to know how long it is going to take to process?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.332957499999793
+v3,I submitted my transfer but it has been pending for quite a while and I was wondering what takes so long? why hasn't it completed,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.4406629999994038
+v3,How can I speed up a transfer?  Mine is pending.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3370446999997512
+v3,How long can an EU transfer take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.262451399999918
+v3,How long does a transfer stay pending?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1941476000001785
+v3,Why hasn't my transfer gone through yet?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.226171900000736
+v3,When will the transfer go through?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1547082999995837
+v3,"I double checked that I have the correct account details , they're right for sure. Transfer is still pending since forever. What should be done now?","{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",2.057821800000056
+v3,"I would like to know why my payment is still pending, can you help?","{""label"": ""transfer_timing"", ""confidence"": 0.8}",1.422108599999774
+v3,"Why does my transfer say ""pending""?","{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2311116000000766
+v3,How long can I expect a transfer to pend for?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2960116000003836
+v3,For how long will my transfer be pending?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2108623000003718
+v3,Transferring money in 2018 to another country shouldn't take this long. My transfer has been pending for too long. I verified my account details are correct.,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.9110093999997844
+v3,Why is a money transfer not showing?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.0778674000002866
+v3,The transfer is coming up as pending the payment is due today. Will I be charged a fee?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.277371199999834
+v3,I am still waiting for a money transfer to show,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.1879925000002913
+v3,My transfer hasn't gone through yet.,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.1274192000000767
+v3,I am confused as to why my transfer could still be pending.,"{""label"": ""transfer_timing"", ""confidence"": 0.8}",1.3275728000007803
+v3,How long does it take for a money transfer to show?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.356080199999269
+v3,What is the wait time for a transfer from the US?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3536172000003717
+v3,I need a fast transfer from China?  How fast will it be?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3891143000000739
+v3,how soon will I see the transfer in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2841185999996014
+v3,How many days does it take until funds are in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3897370999993655
+v3,What is the fastest that I can make a transfer?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2741539999997258
+v3,how long dies it take for transfers to reflect on my balance,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3298322000000553
+v3,"If I started the Bank transfer from Europe, how long will the process take to complete?","{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.492014299999937
+v3,When will a transfer reach my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2073978000007628
+v3,When should I expect to see my transfer hit my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.287062500000502
+v3,Will my transfer immediately show up in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.0740979000001971
+v3,"If I need to do a quick transfer from China, how long should I expect the transfer to take?","{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3260009999994509
+v3,When does the money get transferred to my account,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",0.9913483999998789
+v3,How long do i have to wait for a transfer to reach my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1627296999995451
+v3,How long does it take for funds to come through the US to my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.1580494999998336
+v3,How long is my Europe transfer wait?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2071792999995523
+v3,How long do I have to wait for a transfer from the US?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3334170999996786
+v3,How long is the wait for a US transfer?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.21654800000033
+v3,How many days until the money will be in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3483819000002768
+v3,How long does it take for a transfer?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2224544000000606
+v3,when will i receive a US transfer,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.205940200000441
+v3,How long does it take to process transfers from Europe?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.295157599999584
+v3,I have to transfer something to China as fast as I can. How long will it take to arrive in China?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.623077799999919
+v3,"How long does a transfer take from the point it's sent, to the point it arrives in my account?","{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.6207174999999552
+v3,If my transfer is from Europe how long will it take?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.3117976000003182
+v3,When will money be available in my account?,"{""label"": ""transfer_timing"", ""confidence"": 0.9}",1.2249029999993581
+v3,dont understand why transfer failed,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.1222421000002214
+v3,My transfer didn't work,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.182324399999743
+v3,Tell me why my transfer failed!,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.1865587000002051
+v3,My transfer did not go through.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.1921005999993213
+v3,Can you help me figure out what's happening? I'm trying to transfer money to a friend but it keeps getting returned. I'm not sure what i'm doing wrong.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.742531500000041
+v3,My transfer didn't go through.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",0.9349710000005871
+v3,I could not get my transfer to happen correctly and was wondering why?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.1178759999993417
+v3,"I transferred my funds, why did it not go through?","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.0248201000003974
+v3,Why hasn't my transfer been made?,"{""label"": ""transfer_not_received_by_recipient"", ""confidence"": 0.9}",1.2808208999995259
+v3,My transfer will not go through.,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.1700329000004785
+v3,"The transfer keeps failing , I tried to transfer some money to friends this morning but it keeps getting rejected for some reason, Would you please check the issue ?","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.9136250000001382
+v3,Is the system down? I've been trying to do a transfer and have failed?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.4944437000003745
+v3,I tried to make a transfer but it failed,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.2638495999999577
+v3,Why couldn't I complete a transfer?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.1890645000003133
+v3,"Hi, I'm buying a flat and I'm trying to get my mortgage to go though. Every time I check I simply get an error message. Is there any way you can help me get this money transferred over. Thanks!","{""label"": ""unsure"", ""confidence"": 0.5}",2.2931466
+v3,"I can not seem to make a successful transfer, can you tell me what I'm doing wrong?","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.5474530000001323
+v3,"Please help me as i am continuously facing the issue in transferring money to my friends, as all my transactions are getting failed.","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.6734639999995125
+v3,"I am trying to make a transfer and am unsuccessful, can you please tell me why?","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.4499236999999994
+v3,My transfer did not seem to work.,"{""label"": ""failed_transfer"", ""confidence"": 0.8}",1.2213504000001194
+v3,"I've now been trying to do a really standard transfer 5 times already. What's going on, is your system broken or something?!","{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.7995252999999138
+v3,help me with my transfer,"{""label"": ""unsure"", ""confidence"": 0.5}",1.1097900000004302
+v3,Says my transfer can't be completed?,"{""label"": ""declined_transfer"", ""confidence"": 0.9}",1.25008329999946
+v3,can you tell me why my transfer failed?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",0.9784448000000339
+v3,Why didn't my transfer go through?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",0.9657417999997051
+v3,I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?,"{""label"": ""failed_transfer"", ""confidence"": 0.9}",1.5896542000000409
